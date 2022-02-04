@@ -2,6 +2,8 @@ The table below shows the evaluation of **hashformers** and alternative librarie
 
 HashSet-1 is a sample from the distant HashSet dataset. HashSet-2 is the lowercase version of HashSet-1, and HashSet-3 is the manually annotated portion of HashSet. More information on the datasets and their evaluation is available on the [HashSet paper](https://arxiv.org/abs/2201.06741). 
 
+A script to reproduce the evaluation of ekphrasis is available on [scripts/evaluate_ekphrasis.py](https://github.com/ruanchaves/hashformers/blob/master/scripts/evaluate_ekphrasis.py).
+
 | dataset       | library       |   accuracy |
 |:--------------|:--------------|-----------:|
 | BOUN          | HashtagMaster |     81.60  |
