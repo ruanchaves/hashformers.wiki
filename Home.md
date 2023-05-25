@@ -90,3 +90,9 @@ ws = WordSegmenter(
 What we have covered so far will be sufficient for most projects using the hashformers library: simply load a model as the segmenter ( we recommend using a GPT model ) and start segmenting hashtags in your projects. 
 
 The remainder of this documentation covers use cases that may be useful for advanced users or developers who are seeking ways to contribute to the library. 
+
+* [[Segmenters]] : In-depth documentation of the `TransformerWordSegmenter` class and other segmenter classes available in the library for hashtag segmentation, such as `TweetSegmenter` and `RegexWordSegmenter`.
+
+* [[Benchmarking]] : How to benchmark your segmenters, and benchmarks for some common datasets. 
+
+* [[Customization]] : How to customize your segmenters to include features that are not available out-of-the-box.
