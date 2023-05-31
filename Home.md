@@ -94,5 +94,3 @@ The remainder of this documentation covers use cases that may be useful for adva
 * [[Segmenters]] : In-depth documentation of the `TransformerWordSegmenter` class and other segmenter classes available in the library for hashtag segmentation, such as `TweetSegmenter` and `RegexWordSegmenter`.
 
 * [[Benchmarking]] : How to benchmark your segmenters, and benchmarks for some common datasets. 
-
-* [[Customization]] : How to customize your segmenters to include features that are not available out-of-the-box.
