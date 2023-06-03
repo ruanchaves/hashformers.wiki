@@ -1,14 +1,21 @@
-This page demonstrates how to evaluate a `distilgpt2` model on 1000 hashtags.
+The script on this page demonstrates how to evaluate a `distilgpt2` model on 1000 hashtags. It can be easily modified to evaluate other models.
 
 We collect our hashtags from 10 word segmentation datasets by taking the first 100 hashtags from each dataset. 
 
-For more information, read the article [15 Datasets for Word Segmentation on the Hugging Face Hub](https://ruanchaves.medium.com/15-datasets-for-word-segmentation-on-the-hugging-face-hub-4f24cb971e48). 
+For more information on the datasets, read the article [15 Datasets for Word Segmentation on the Hugging Face Hub](https://ruanchaves.medium.com/15-datasets-for-word-segmentation-on-the-hugging-face-hub-4f24cb971e48). 
 
 ```python
 from hashformers.experiments.evaluation import evaluate_df
 import pandas as pd
 from hashformers import TransformerWordSegmenter
 from datasets import load_dataset
+
+ws = TransformerWordSegmenter(
+    segmenter_model_name_or_path="distilgpt2",
+    segmenter_model_type="incremental",
+    reranker_model_name_or_path=None,
+    reranker_model_type=None,
+)
 
 user = "ruanchaves"
 
@@ -26,13 +33,6 @@ dataset_names = [
 ]
 
 dataset_names = [ f"{user}/{dataset}" for dataset in dataset_names ]
-
-ws = TransformerWordSegmenter(
-    segmenter_model_name_or_path="distilgpt2",
-    segmenter_model_type="incremental",
-    reranker_model_name_or_path=None,
-    reranker_model_type=None,
-)
 
 def generate_experiments(datasets, splits, samples=100):
     for dataset_name in datasets:
