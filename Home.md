@@ -28,7 +28,7 @@ pip install hashformers
 
 Once you have hashformers installed, you can load a hashtag segmenter using your preferred model. Here's an example using the GPT-2 model:
 
-```
+```python
 from hashformers import TransformerWordSegmenter as WordSegmenter
 ws = WordSegmenter(
     segmenter_model_name_or_path="gpt2",
@@ -60,7 +60,7 @@ The following model types are available:
 
 For more information on the scorers, check the [minicons](https://github.com/kanishkamisra/minicons) repository.
 
-While it is possible to use any model as the segmenter, based on our research, GPT models have demonstrated good results when used as the segmenter.
+While it is possible to use any model as the segmenter, based on our research, incremental models have demonstrated good results when used as the segmenter.
 
 ### Example: German Hashtag Segmentation
 
@@ -87,7 +87,7 @@ ws = WordSegmenter(
 
 ## Learn More
 
-What we have covered so far will be sufficient for most projects using the hashformers library: simply load a model as the segmenter ( we recommend using a GPT model ) and start segmenting hashtags in your projects. 
+What we have covered so far will be sufficient for most projects using the hashformers library: simply load a model as the segmenter (we recommend using GPT-2 or some other incremental model) and start segmenting hashtags in your projects. 
 
 The remainder of this documentation covers use cases that may be useful for advanced users or developers who are seeking ways to contribute to the library. 
 
