@@ -1,4 +1,4 @@
-Here we evaluate a `distilgpt2` model on 1000 hashtags.
+This page demonstrates how to evaluate a `distilgpt2` model on 1000 hashtags.
 
 We collect our hashtags from 10 word segmentation datasets by taking the first 100 hashtags from each dataset. 
 
