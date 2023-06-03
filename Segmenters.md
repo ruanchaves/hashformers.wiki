@@ -127,7 +127,7 @@ It is possible that you want to calculate log-likelihoods in a way that is diffe
 
 * Initialize `TransformerWordSegmenter` with both segmenter and reranker model types initialized to `None`. 
 
-* Write a class that inherits from `MiniconsLM` and make your own implementation of the method `get_batch_scores(self, batch)`, overriding the default method. 
+* Write a class that inherits from `MiniconsLM` and make your own implementation of the method `get_batch_scores(self, batch)`, overriding the default method. You can check the implementation for the MiniconsLM class [here](https://github.com/ruanchaves/hashformers/blob/minicons/src/hashformers/beamsearch/minicons_lm.py). 
 
 * After that, simply use the `set_segmenter` and (optionally) `set_reranker` methods in your `TransformerWordSegmenter` object. 
 
