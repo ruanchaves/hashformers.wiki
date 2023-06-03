@@ -149,7 +149,7 @@ class PrefixedMiniconsLM(MiniconsLM):
         prefixes = ["This is a twitter hashtag: "] * len(batch)
 
         if self.model_type == 'IncrementalLMScorer':
-            batch = [ x + y for x,y in zip(prefixes, batch) ] 
+            batch = [ x + y for x,y in zip(prefixes, batch) ]
             return self.incremental_sequence_score(batch)
         elif self.model_type == 'MaskedLMScorer':
             return self.scorer.partial_score(prefixes, batch, reduction = lambda x: -x.sum(0).item())
