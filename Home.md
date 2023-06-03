@@ -72,6 +72,19 @@ ws = WordSegmenter(
     segmenter_model_type="incremental"
 ```
 
+### Example: Large Language Models
+
+You can also use large language models (LLMs) for hashtag segmentation. Here we combine [GPT-J](https://huggingface.co/EleutherAI/gpt-j-6b) and [Dolly](https://huggingface.co/databricks/dolly-v2-3b):
+
+```
+ws = WordSegmenter(
+    segmenter_model_name_or_path="EleutherAI/gpt-j-6b",
+    segmenter_model_type="incremental",
+    reranker_model_name_or_path="databricks/dolly-v2-3b",
+    reranker_model_type="incremental"
+)
+```
+
 ### Using Class Names for Model Types
 
 You can also call scorers by their class name directly. This can be useful if minicons implements a scorer that is not listed above. Here's an example:
