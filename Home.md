@@ -94,6 +94,7 @@ You can also call scorers by their class name directly. This can be useful if mi
 ws = WordSegmenter(
     segmenter_model_name_or_path="dbmz/german-gpt2",
     segmenter_model_type="IncrementalLMScorer"
+)
 ```
 
 <a name="learn-more" />
