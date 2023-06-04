@@ -70,6 +70,7 @@ Suppose you want to segment hashtags in German. You can use a [German GPT-2 mode
 ws = WordSegmenter(
     segmenter_model_name_or_path="dbmz/german-gpt2",
     segmenter_model_type="incremental"
+)
 ```
 
 ### Example: Large Language Models
