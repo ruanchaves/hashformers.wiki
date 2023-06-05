@@ -1,4 +1,4 @@
-## Isn't it possible to solve this problem simply by few-shot learning?
+## Isn't it possible to solve this problem simply with few-shot learning?
 
 In our experiments, few-shot learning achieved relatively low accuracy for language models that can be easily deployed on consumer-grade GPUs, such as GPT-2. However, the beam search approach implemented in hashformers enabled us to achieve state-of-the-art results for this task.
 
