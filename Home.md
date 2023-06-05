@@ -106,6 +106,8 @@ What we have covered so far will be sufficient for most projects using the hashf
 
 The remainder of this documentation covers use cases that may be useful for advanced users or developers who are seeking ways to contribute to the library. 
 
+* [[Frequently-Asked-Questions-(FAQ)]] : Frequently asked questions about the library. 
+
 * [[Segmenters]] : In-depth documentation of the `TransformerWordSegmenter` class and other segmenter classes available in the library for hashtag segmentation, such as `TweetSegmenter` and `RegexWordSegmenter`.
 
 * [[Benchmarking]] : How to benchmark your segmenters, and benchmarks for some common datasets. 
